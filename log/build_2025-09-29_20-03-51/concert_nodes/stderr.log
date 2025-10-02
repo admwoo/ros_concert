@@ -1,0 +1,104 @@
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kinterface[m[K’ was not declared in this scope; did you mean ‘[01m[Kinterfaces[m[K’?
+   33 |         rclcpp::Publisher<[01;31m[Kinterface[m[K::msg::ConcertInfo>::SharedPtr publisher_;
+      |                           [01;31m[K^~~~~~~~~[m[K
+      |                           [32m[Kinterfaces[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:54:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo[01;31m[K>[m[K::SharedPtr publisher_;
+      |                                                      [01;31m[K^[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo>::[01;31m[KSharedPtr[m[K publisher_;
+      |                                                         [01;31m[K^~~~~~~~~[m[K
+      |                                                                  [32m[K;[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ does not name a type; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo>::SharedPtr [01;31m[Kpublisher_[m[K;
+      |                                                                   [01;31m[K^~~~~~~~~~[m[K
+      |                                                                   [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:36:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+   36 | }
+      |  [01;31m[K^[m[K
+      |  [32m[K;[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kinterface[m[K’ was not declared in this scope; did you mean ‘[01m[Kinterfaces[m[K’?
+   33 |         rclcpp::Publisher<[01;31m[Kinterface[m[K::msg::ConcertInfo>::SharedPtr publisher_;
+      |                           [01;31m[K^~~~~~~~~[m[K
+      |                           [32m[Kinterfaces[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:54:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo[01;31m[K>[m[K::SharedPtr publisher_;
+      |                                                      [01;31m[K^[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo>::[01;31m[KSharedPtr[m[K publisher_;
+      |                                                         [01;31m[K^~~~~~~~~[m[K
+      |                                                                  [32m[K;[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ does not name a type; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   33 |         rclcpp::Publisher<interface::msg::ConcertInfo>::SharedPtr [01;31m[Kpublisher_[m[K;
+      |                                                                   [01;31m[K^~~~~~~~~~[m[K
+      |                                                                   [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:36:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+   36 | }
+      |  [01;31m[K^[m[K
+      |  [32m[K;[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K()[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:13:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   13 |             [01;31m[Kpublisher_[m[K =
+      |             [01;31m[K^~~~~~~~~~[m[K
+      |             [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K()[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:13:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   13 |             [01;31m[Kpublisher_[m[K =
+      |             [01;31m[K^~~~~~~~~~[m[K
+      |             [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:28:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass ConcertServer[m[K’ has no member named ‘[01m[Kpublisher_[m[K’
+   28 |                 this->[01;31m[Kpublisher_[m[K->publish(message);
+      |                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K()[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:30:46:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""s[m[K’
+   30 |             timer_ = this->create_wall_timer([01;31m[K1s[m[K, publish_msg);
+      |                                              [01;31m[K^~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K At global scope:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:38:5:[m[K [01;35m[Kwarning: [m[Ksecond argument of ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’ should be ‘[01m[Kchar **[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmain-Wmain]8;;[m[K]
+   38 | int [01;35m[Kmain[m[K(int argc, char* argv) {
+      |     [01;35m[K^~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:39:24:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kchar*[m[K’ to ‘[01m[Kconst char* const*[m[K’
+   39 |     rclcpp::init(argc, [01;31m[Kargv[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [01;31m[K|[m[K
+      |                        [01;31m[Kchar*[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:77:24:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rclcpp::[01;32m[Kinit[m[K(int, const char* const*, const InitOptions&, SignalHandlerOptions)[m[K’
+   77 |   [01;36m[Kchar const * const * argv[m[K,
+      |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:28:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass ConcertServer[m[K’ has no member named ‘[01m[Kpublisher_[m[K’
+   28 |                 this->[01;31m[Kpublisher_[m[K->publish(message);
+      |                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K()[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:30:46:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""s[m[K’
+   30 |             timer_ = this->create_wall_timer([01;31m[K1s[m[K, publish_msg);
+      |                                              [01;31m[K^~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K At global scope:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:38:5:[m[K [01;35m[Kwarning: [m[Ksecond argument of ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’ should be ‘[01m[Kchar **[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmain-Wmain]8;;[m[K]
+   38 | int [01;35m[Kmain[m[K(int argc, char* argv) {
+      |     [01;35m[K^~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:39:24:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kchar*[m[K’ to ‘[01m[Kconst char* const*[m[K’
+   39 |     rclcpp::init(argc, [01;31m[Kargv[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [01;31m[K|[m[K
+      |                        [01;31m[Kchar*[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:77:24:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rclcpp::[01;32m[Kinit[m[K(int, const char* const*, const InitOptions&, SignalHandlerOptions)[m[K’
+   77 |   [01;36m[Kchar const * const * argv[m[K,
+      |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/publisher.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/subscriber.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

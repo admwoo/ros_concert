@@ -1,0 +1,3 @@
+/home/wbk/concert_ws/build/interfaces/rosidl_adapter/interfaces:msg/ConcertInfo.idl
+/home/wbk/concert_ws/build/interfaces/rosidl_adapter/interfaces:srv/BuyTicket.idl
+/home/wbk/concert_ws/build/interfaces/rosidl_adapter/interfaces:action/TicketSale.idl

@@ -1,0 +1,9 @@
+[ 50%] Built target customer
+[ 75%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kexecute[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<interfaces::action::TicketSale> >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:111:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kmusn_names_[m[K’
+  111 |             [01;31m[Kmusn_names_[m[K.push_back(goal->musn_name);
+      |             [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

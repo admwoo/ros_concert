@@ -1,0 +1,10 @@
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/customer.dir/src/customer.cpp.o[0m
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In member function ‘[01m[Kvoid Customer::[01;32m[Kbuy_tickets[m[K(uint32_t, uint32_t)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:46:52:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope; did you mean ‘[01m[KNode[m[K’?
+   46 |             if (rclcpp::spin_until_future_complete([01;31m[Knode[m[K, result) ==
+      |                                                    [01;31m[K^~~~[m[K
+      |                                                    [32m[KNode[m[K
+gmake[2]: *** [CMakeFiles/customer.dir/build.make:76: CMakeFiles/customer.dir/src/customer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/customer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

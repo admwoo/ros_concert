@@ -1,0 +1,24 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.026s] [100%] Built target customer
+[0.026s] [100%] Built target server
+[0.030s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.031s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes
+[0.034s] -- Install configuration: ""
+[0.034s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/server
+[0.034s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/customer
+[0.034s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/package_run_dependencies/concert_nodes
+[0.034s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/parent_prefix_path/concert_nodes
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.sh
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.dsv
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.sh
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.dsv
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.bash
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.sh
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.zsh
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.dsv
+[0.035s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.dsv
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/packages/concert_nodes
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig.cmake
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig-version.cmake
+[0.035s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.xml
+[0.036s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes

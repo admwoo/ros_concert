@@ -1,0 +1,472 @@
+[0.000000] (-) TimerEvent: {}
+[0.000292] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.000322] (concert_nodes) JobQueued: {'identifier': 'concert_nodes', 'dependencies': OrderedDict({'interfaces': '/home/wbk/concert_ws/install/interfaces'})}
+[0.000339] (interfaces) JobStarted: {'identifier': 'interfaces'}
+[0.004370] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'cmake'}
+[0.004720] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'build'}
+[0.004986] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wbk/concert_ws/build/interfaces', '--', '-j11', '-l11'], 'cwd': '/home/wbk/concert_ws/build/interfaces', 'env': OrderedDict({'HOSTNAME': '8ca1b6d2a91b', 'GIT_ASKPASS': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/wbk/concert_ws/install/interfaces/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh', 'HOME': '/home/wbk', 'TERM_PROGRAM_VERSION': '1.103.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-cb830e3a-03e6-4bbd-81c9-4721082b405a.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/home/wbk/concert_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-6493c58a-3957-4517-99c3-60e9f4f56920.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock"]', 'DISPLAY': 'novnc:0.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-26d1869472.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/wbk/concert_ws/install/concert_nodes:/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_MASTER_URI': 'http://roscore:11311', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/wbk/concert_ws/build/interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/wbk/concert_ws/install/concert_nodes:/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy'}), 'shell': False}
+[0.030844] (interfaces) StdoutLine: {'line': b'[  1%] Built target interfaces__rosidl_generator_type_description\n'}
+[0.036976] (interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_interfaces\n'}
+[0.040532] (interfaces) StdoutLine: {'line': b'[  3%] Built target interfaces__cpp\n'}
+[0.041664] (interfaces) StdoutLine: {'line': b'[ 24%] Built target interfaces__rosidl_generator_c\n'}
+[0.054330] (interfaces) StdoutLine: {'line': b'[ 33%] Built target interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.054702] (interfaces) StdoutLine: {'line': b'[ 42%] Built target interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.054834] (interfaces) StdoutLine: {'line': b'[ 51%] Built target interfaces__rosidl_typesupport_c\n'}
+[0.054941] (interfaces) StdoutLine: {'line': b'[ 61%] Built target interfaces__rosidl_typesupport_cpp\n'}
+[0.055650] (interfaces) StdoutLine: {'line': b'[ 70%] Built target interfaces__rosidl_typesupport_introspection_c\n'}
+[0.056396] (interfaces) StdoutLine: {'line': b'[ 79%] Built target interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.063614] (interfaces) StdoutLine: {'line': b'[ 79%] Built target interfaces\n'}
+[0.072509] (interfaces) StdoutLine: {'line': b'[ 81%] Built target interfaces__py\n'}
+[0.081679] (interfaces) StdoutLine: {'line': b'[ 88%] Built target interfaces__rosidl_generator_py\n'}
+[0.091297] (interfaces) StdoutLine: {'line': b'[100%] Built target interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[0.091467] (interfaces) StdoutLine: {'line': b'[100%] Built target interfaces_s__rosidl_typesupport_introspection_c\n'}
+[0.091522] (interfaces) StdoutLine: {'line': b'[100%] Built target interfaces_s__rosidl_typesupport_c\n'}
+[0.100154] (-) TimerEvent: {}
+[0.111965] (interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[0.116237] (interfaces) StdoutLine: {'line': b'writing interfaces.egg-info/PKG-INFO\n'}
+[0.116376] (interfaces) StdoutLine: {'line': b'writing dependency_links to interfaces.egg-info/dependency_links.txt\n'}
+[0.116456] (interfaces) StdoutLine: {'line': b'writing top-level names to interfaces.egg-info/top_level.txt\n'}
+[0.127219] (interfaces) StdoutLine: {'line': b"reading manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[0.127520] (interfaces) StdoutLine: {'line': b"writing manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[0.139330] (interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_interfaces_egg\n'}
+[0.143666] (interfaces) CommandEnded: {'returncode': 0}
+[0.144024] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'install'}
+[0.147041] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/wbk/concert_ws/build/interfaces'], 'cwd': '/home/wbk/concert_ws/build/interfaces', 'env': OrderedDict({'HOSTNAME': '8ca1b6d2a91b', 'GIT_ASKPASS': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/wbk/concert_ws/install/interfaces/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh', 'HOME': '/home/wbk', 'TERM_PROGRAM_VERSION': '1.103.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-cb830e3a-03e6-4bbd-81c9-4721082b405a.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/home/wbk/concert_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-6493c58a-3957-4517-99c3-60e9f4f56920.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock"]', 'DISPLAY': 'novnc:0.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-26d1869472.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/wbk/concert_ws/install/concert_nodes:/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_MASTER_URI': 'http://roscore:11311', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/wbk/concert_ws/build/interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/wbk/concert_ws/install/concert_nodes:/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy'}), 'shell': False}
+[0.150090] (interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.150210] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces\n'}
+[0.150269] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/msg/ConcertInfo.json\n'}
+[0.150336] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/srv/BuyTicket.json\n'}
+[0.150484] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/action/TicketSale.json\n'}
+[0.150555] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.150617] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.150671] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.150768] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__type_support.c\n'}
+[0.150883] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__struct.h\n'}
+[0.150935] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__type_support.h\n'}
+[0.151000] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__description.c\n'}
+[0.151027] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__functions.c\n'}
+[0.151064] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__functions.h\n'}
+[0.151094] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/buy_ticket.h\n'}
+[0.151124] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.151174] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.151246] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__type_support.c\n'}
+[0.151419] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__struct.h\n'}
+[0.151512] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__type_support.h\n'}
+[0.151555] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__description.c\n'}
+[0.151589] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__functions.h\n'}
+[0.151647] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__functions.c\n'}
+[0.151677] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/ticket_sale.h\n'}
+[0.151764] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.151865] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.151941] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__functions.h\n'}
+[0.151996] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__struct.h\n'}
+[0.152035] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__description.c\n'}
+[0.152077] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__functions.c\n'}
+[0.152124] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__type_support.c\n'}
+[0.152212] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__type_support.h\n'}
+[0.152240] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/concert_info.h\n'}
+[0.152300] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.152358] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/library_path.sh\n'}
+[0.152455] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/library_path.dsv\n'}
+[0.152505] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_generator_c.so\n'}
+[0.152618] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.152683] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.152735] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.152823] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__rosidl_typesupport_fastrtps_c.h\n'}
+[0.152942] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.153017] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.153087] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__rosidl_typesupport_fastrtps_c.h\n'}
+[0.153153] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.153218] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.153254] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.153312] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.153370] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[0.153463] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.153533] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.153580] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.153613] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__type_support.c\n'}
+[0.153667] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__rosidl_typesupport_introspection_c.h\n'}
+[0.153708] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.153762] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.153788] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__rosidl_typesupport_introspection_c.h\n'}
+[0.153811] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__type_support.c\n'}
+[0.153845] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.153891] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.153933] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__rosidl_typesupport_introspection_c.h\n'}
+[0.154036] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__type_support.c\n'}
+[0.154087] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.154123] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so\n'}
+[0.154176] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so\n'}
+[0.154220] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.154291] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.154345] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.154397] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__traits.hpp\n'}
+[0.154450] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__builder.hpp\n'}
+[0.154545] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__struct.hpp\n'}
+[0.154630] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__type_support.hpp\n'}
+[0.154689] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/buy_ticket.hpp\n'}
+[0.154718] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.154740] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.154773] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__builder.hpp\n'}
+[0.154797] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__struct.hpp\n'}
+[0.154819] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__traits.hpp\n'}
+[0.154841] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__type_support.hpp\n'}
+[0.154862] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/ticket_sale.hpp\n'}
+[0.154893] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.154929] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.154952] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__traits.hpp\n'}
+[0.154975] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__builder.hpp\n'}
+[0.154996] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__struct.hpp\n'}
+[0.155018] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__type_support.hpp\n'}
+[0.155041] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.155083] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/concert_info.hpp\n'}
+[0.155111] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.155133] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.155154] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.155176] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/dds_fastrtps\n'}
+[0.155198] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.155220] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.155241] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.155263] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.155285] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/dds_fastrtps\n'}
+[0.155307] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.155329] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.155350] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/dds_fastrtps\n'}
+[0.155372] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.155395] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.155417] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.155439] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces\n'}
+[0.155460] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.155482] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.155505] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.155527] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/srv/detail/buy_ticket__type_support.cpp\n'}
+[0.155548] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action\n'}
+[0.155570] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail\n'}
+[0.155591] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__type_support.cpp\n'}
+[0.155613] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/action/detail/ticket_sale__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.155635] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.155657] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[0.155678] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__type_support.cpp\n'}
+[0.155700] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/include/interfaces/interfaces/msg/detail/concert_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.155721] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[0.155743] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so\n'}
+[0.155764] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/pythonpath.sh\n'}
+[0.155785] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/pythonpath.dsv\n'}
+[0.155807] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info\n'}
+[0.155829] (interfaces) StdoutLine: {'line': b'-- Installing: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[0.155851] (interfaces) StdoutLine: {'line': b'-- Installing: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[0.155873] (interfaces) StdoutLine: {'line': b'-- Installing: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[0.155894] (interfaces) StdoutLine: {'line': b'-- Installing: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[0.155916] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces\n'}
+[0.155938] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/srv\n'}
+[0.155959] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_buy_ticket.py\n'}
+[0.155981] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/srv/__init__.py\n'}
+[0.156002] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_buy_ticket_s.c\n'}
+[0.156023] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.156046] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/__init__.py\n'}
+[0.156079] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.156101] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/action\n'}
+[0.156123] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/action/__init__.py\n'}
+[0.156144] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/action/_ticket_sale_s.c\n'}
+[0.156167] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/action/_ticket_sale.py\n'}
+[0.156189] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg\n'}
+[0.156210] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/__init__.py\n'}
+[0.156231] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_concert_info_s.c\n'}
+[0.156252] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_concert_info.py\n'}
+[0.156274] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[0.156295] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[0.156316] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so\n'}
+[0.156338] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[0.168767] (interfaces) StdoutLine: {'line': b"Listing '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces'...\n"}
+[0.168820] (interfaces) StdoutLine: {'line': b"Listing '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/action'...\n"}
+[0.168843] (interfaces) StdoutLine: {'line': b"Listing '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg'...\n"}
+[0.168865] (interfaces) StdoutLine: {'line': b"Listing '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/srv'...\n"}
+[0.171551] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[0.171719] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[0.171873] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so\n'}
+[0.172049] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so\n'}
+[0.172166] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/msg/ConcertInfo.idl\n'}
+[0.172244] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/srv/BuyTicket.idl\n'}
+[0.172342] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/action/TicketSale.idl\n'}
+[0.172425] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/msg/ConcertInfo.msg\n'}
+[0.172479] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/srv/BuyTicket.srv\n'}
+[0.172513] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/action/TicketSale.action\n'}
+[0.172565] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces\n'}
+[0.172634] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces\n'}
+[0.172666] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.sh\n'}
+[0.172690] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv\n'}
+[0.172737] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/path.sh\n'}
+[0.172767] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/environment/path.dsv\n'}
+[0.172844] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/local_setup.bash\n'}
+[0.172935] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/local_setup.sh\n'}
+[0.172962] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/local_setup.zsh\n'}
+[0.173000] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/local_setup.dsv\n'}
+[0.173042] (interfaces) StdoutLine: {'line': b'-- Installing: /home/wbk/concert_ws/install/interfaces/share/interfaces/package.dsv\n'}
+[0.173116] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/ament_index/resource_index/packages/interfaces\n'}
+[0.173180] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake\n'}
+[0.173238] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.173287] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.173354] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.173398] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.173454] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.173577] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake\n'}
+[0.173628] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.173682] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake\n'}
+[0.173739] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.173769] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.173824] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.173853] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.173884] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[0.173913] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.173938] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake\n'}
+[0.173961] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.173983] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[0.174005] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.174027] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.174049] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.174079] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.174128] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.174158] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.174189] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake\n'}
+[0.174225] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake\n'}
+[0.174258] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/wbk/concert_ws/install/interfaces/share/interfaces/package.xml\n'}
+[0.174790] (interfaces) CommandEnded: {'returncode': 0}
+[0.183935] (interfaces) JobEnded: {'identifier': 'interfaces', 'rc': 0}
+[0.184219] (concert_nodes) JobStarted: {'identifier': 'concert_nodes'}
+[0.187165] (concert_nodes) JobProgress: {'identifier': 'concert_nodes', 'progress': 'cmake'}
+[0.187518] (concert_nodes) JobProgress: {'identifier': 'concert_nodes', 'progress': 'build'}
+[0.187754] (concert_nodes) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wbk/concert_ws/build/concert_nodes', '--', '-j11', '-l11'], 'cwd': '/home/wbk/concert_ws/build/concert_nodes', 'env': OrderedDict({'HOSTNAME': '8ca1b6d2a91b', 'GIT_ASKPASS': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/wbk/concert_ws/install/interfaces/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'BROWSER': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh', 'HOME': '/home/wbk', 'TERM_PROGRAM_VERSION': '1.103.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-cb830e3a-03e6-4bbd-81c9-4721082b405a.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'COLCON_PREFIX_PATH': '/home/wbk/concert_ws/install', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-6493c58a-3957-4517-99c3-60e9f4f56920.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/wbk/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock"]', 'DISPLAY': 'novnc:0.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-26d1869472.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-6493c58a-3957-4517-99c3-60e9f4f56920.sock', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/wbk/concert_ws/install/concert_nodes:/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_MASTER_URI': 'http://roscore:11311', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/wbk/concert_ws/build/concert_nodes', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy'}), 'shell': False}
+[0.201896] (-) TimerEvent: {}
+[0.216566] (concert_nodes) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o\x1b[0m\n'}
+[0.216946] (concert_nodes) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/buy_client.dir/src/customer.cpp.o\x1b[0m\n'}
+[0.217206] (concert_nodes) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o\x1b[0m\n'}
+[0.217254] (concert_nodes) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o\x1b[0m\n'}
+[0.302196] (-) TimerEvent: {}
+[0.405363] (-) TimerEvent: {}
+[0.510629] (-) TimerEvent: {}
+[0.616205] (-) TimerEvent: {}
+[0.717645] (-) TimerEvent: {}
+[0.820248] (-) TimerEvent: {}
+[0.926177] (-) TimerEvent: {}
+[1.028430] (-) TimerEvent: {}
+[1.131875] (-) TimerEvent: {}
+[1.238134] (-) TimerEvent: {}
+[1.342099] (-) TimerEvent: {}
+[1.440080] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.440525] (concert_nodes) StderrLine: {'line': b'   63 |         std::string concert_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Lollapalooza", "Coachella", "The Big House"};\n'}
+[1.440566] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440599] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.440624] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.440657] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440680] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.440703] (concert_nodes) StderrLine: {'line': b'   64 |         std::string musn_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Various Artists", "Various Artists", "Zach Bryan"};\n'}
+[1.440726] (concert_nodes) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440749] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.440771] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.440794] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440816] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.440839] (concert_nodes) StderrLine: {'line': b'   65 |         std::string concert_dates_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};\n'}
+[1.440861] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440892] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.440915] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.440937] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.440959] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.440981] (concert_nodes) StderrLine: {'line': b'   66 |         uint32_t prices_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {415, 649, 170};\n'}
+[1.441006] (concert_nodes) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.441028] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.441050] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.441086] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.443583] (-) TimerEvent: {}
+[1.445333] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kucontext_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.445426] (concert_nodes) StderrLine: {'line': b'   67 |         uint32_t remng_durations_[\x1b[01;31m\x1b[Kconcert_\x1b[m\x1b[K] = {307, 195, 0};\n'}
+[1.445453] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.445479] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[32m\x1b[Kucontext_t\x1b[m\x1b[K\n'}
+[1.448271] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.448342] (concert_nodes) StderrLine: {'line': b'   63 |         std::string concert_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Lollapalooza", "Coachella", "The Big House"};\n'}
+[1.448367] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448395] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.448418] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.448440] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448464] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.448486] (concert_nodes) StderrLine: {'line': b'   64 |         std::string musn_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Various Artists", "Various Artists", "Zach Bryan"};\n'}
+[1.448511] (concert_nodes) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448533] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.448555] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.448576] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448599] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.448622] (concert_nodes) StderrLine: {'line': b'   65 |         std::string concert_dates_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};\n'}
+[1.448659] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448701] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.448749] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.448781] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.448809] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.449096] (concert_nodes) StderrLine: {'line': b'   66 |         uint32_t prices_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {415, 649, 170};\n'}
+[1.449177] (concert_nodes) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.449235] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.449291] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.449345] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.449398] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.449454] (concert_nodes) StderrLine: {'line': b'   63 |         std::string concert_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Lollapalooza", "Coachella", "The Big House"};\n'}
+[1.449507] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.449560] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.449613] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.449665] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.449718] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.449772] (concert_nodes) StderrLine: {'line': b'   64 |         std::string musn_names_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"Various Artists", "Various Artists", "Zach Bryan"};\n'}
+[1.449825] (concert_nodes) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.449885] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.449945] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.450011] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.450096] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.450166] (concert_nodes) StderrLine: {'line': b'   65 |         std::string concert_dates_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};\n'}
+[1.450227] (concert_nodes) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.450279] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.450335] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.450389] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.450440] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of non-static data member \xe2\x80\x98\x1b[01m\x1b[KConcertServer::concert_count_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.450493] (concert_nodes) StderrLine: {'line': b'   66 |         uint32_t prices_[\x1b[01;31m\x1b[Kconcert_count_\x1b[m\x1b[K] = {415, 649, 170};\n'}
+[1.450545] (concert_nodes) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.450596] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[1.450648] (concert_nodes) StderrLine: {'line': b'   62 |         uint32_t \x1b[01;36m\x1b[Kconcert_count_\x1b[m\x1b[K = 3;\n'}
+[1.450700] (concert_nodes) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.453511] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kucontext_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.453586] (concert_nodes) StderrLine: {'line': b'   67 |         uint32_t remng_durations_[\x1b[01;31m\x1b[Kconcert_\x1b[m\x1b[K] = {307, 195, 0};\n'}
+[1.453609] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.453632] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[32m\x1b[Kucontext_t\x1b[m\x1b[K\n'}
+[1.454142] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.454207] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.454403] (concert_nodes) StderrLine: {'line': b'   31 |                 message.concert_names = \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K;\n'}
+[1.454509] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.454533] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kucontext_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.454556] (concert_nodes) StderrLine: {'line': b'   67 |         uint32_t remng_durations_[\x1b[01;31m\x1b[Kconcert_\x1b[m\x1b[K] = {307, 195, 0};\n'}
+[1.454579] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.454601] (concert_nodes) StderrLine: {'line': b'      |                                   \x1b[32m\x1b[Kucontext_t\x1b[m\x1b[K\n'}
+[1.459549] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmusn_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.459642] (concert_nodes) StderrLine: {'line': b'   32 |                 message.musn_names = \x1b[01;31m\x1b[Kmusn_names_\x1b[m\x1b[K;\n'}
+[1.459666] (concert_nodes) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.462285] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.462350] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.462377] (concert_nodes) StderrLine: {'line': b'   31 |                 message.concert_names = \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K;\n'}
+[1.462401] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.462860] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.462906] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.462930] (concert_nodes) StderrLine: {'line': b'   31 |                 message.concert_names = \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K;\n'}
+[1.462953] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.465141] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_dates_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.465224] (concert_nodes) StderrLine: {'line': b'   33 |                 message.concert_dates = \x1b[01;31m\x1b[Kconcert_dates_\x1b[m\x1b[K;\n'}
+[1.465248] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.467639] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmusn_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.467707] (concert_nodes) StderrLine: {'line': b'   32 |                 message.musn_names = \x1b[01;31m\x1b[Kmusn_names_\x1b[m\x1b[K;\n'}
+[1.467733] (concert_nodes) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.468113] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmusn_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.468155] (concert_nodes) StderrLine: {'line': b'   32 |                 message.musn_names = \x1b[01;31m\x1b[Kmusn_names_\x1b[m\x1b[K;\n'}
+[1.468179] (concert_nodes) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.469932] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.469999] (concert_nodes) StderrLine: {'line': b'   34 |                 message.prices = \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K;\n'}
+[1.470024] (concert_nodes) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.473624] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_dates_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.473718] (concert_nodes) StderrLine: {'line': b'   33 |                 message.concert_dates = \x1b[01;31m\x1b[Kconcert_dates_\x1b[m\x1b[K;\n'}
+[1.473749] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.474178] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_dates_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.474227] (concert_nodes) StderrLine: {'line': b'   33 |                 message.concert_dates = \x1b[01;31m\x1b[Kconcert_dates_\x1b[m\x1b[K;\n'}
+[1.474253] (concert_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.475868] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kremng_durations_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_duration_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.475936] (concert_nodes) StderrLine: {'line': b'   35 |                 message.remng_durations = \x1b[01;31m\x1b[Kremng_durations_\x1b[m\x1b[K;\n'}
+[1.475961] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.475986] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[32m\x1b[Krmw_duration_t\x1b[m\x1b[K\n'}
+[1.478404] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.478486] (concert_nodes) StderrLine: {'line': b'   34 |                 message.prices = \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K;\n'}
+[1.478511] (concert_nodes) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.478912] (concert_nodes) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[1.478962] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[1.479000] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4\x1b[m\x1b[K:\n'}
+[1.479213] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ConcertServer::\x1b[01;32m\x1b[Kticket_purchase\x1b[m\x1b[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.479312] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kleft operand of comma operator has no effect [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value\x07-Wunused-value\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.479372] (concert_nodes) StderrLine: {'line': b'   45 |             RCLCPP_INFO_STREAM(this->get_logger(), (\x1b[01;35m\x1b[K"Received request to buy %u tickets for concert id %u"\x1b[m\x1b[K, request->quantity, request->concert_id));\n'}
+[1.479429] (concert_nodes) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.479492] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.479546] (concert_nodes) StderrLine: {'line': b'   34 |                 message.prices = \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K;\n'}
+[1.479599] (concert_nodes) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.484131] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.484333] (concert_nodes) StderrLine: {'line': b'   51 |             uint32_t purchase_total = request->quantity * \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K[request->concert_id];\n'}
+[1.484362] (concert_nodes) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.484396] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kremng_durations_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_duration_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.484421] (concert_nodes) StderrLine: {'line': b'   35 |                 message.remng_durations = \x1b[01;31m\x1b[Kremng_durations_\x1b[m\x1b[K;\n'}
+[1.484444] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.484466] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[32m\x1b[Krmw_duration_t\x1b[m\x1b[K\n'}
+[1.484770] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kremng_durations_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_duration_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.484877] (concert_nodes) StderrLine: {'line': b'   35 |                 message.remng_durations = \x1b[01;31m\x1b[Kremng_durations_\x1b[m\x1b[K;\n'}
+[1.484938] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.484993] (concert_nodes) StderrLine: {'line': b'      |                                           \x1b[32m\x1b[Krmw_duration_t\x1b[m\x1b[K\n'}
+[1.487337] (concert_nodes) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[1.487432] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[1.487480] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4\x1b[m\x1b[K:\n'}
+[1.487526] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ConcertServer::\x1b[01;32m\x1b[Kticket_purchase\x1b[m\x1b[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.487562] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kleft operand of comma operator has no effect [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value\x07-Wunused-value\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.487598] (concert_nodes) StderrLine: {'line': b'   45 |             RCLCPP_INFO_STREAM(this->get_logger(), (\x1b[01;35m\x1b[K"Received request to buy %u tickets for concert id %u"\x1b[m\x1b[K, request->quantity, request->concert_id));\n'}
+[1.487644] (concert_nodes) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.487933] (concert_nodes) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[1.488018] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[1.488098] (concert_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4\x1b[m\x1b[K:\n'}
+[1.488160] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ConcertServer::\x1b[01;32m\x1b[Kticket_purchase\x1b[m\x1b[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.488218] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kleft operand of comma operator has no effect [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value\x07-Wunused-value\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.488273] (concert_nodes) StderrLine: {'line': b'   45 |             RCLCPP_INFO_STREAM(this->get_logger(), (\x1b[01;35m\x1b[K"Received request to buy %u tickets for concert id %u"\x1b[m\x1b[K, request->quantity, request->concert_id));\n'}
+[1.488327] (concert_nodes) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.490169] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.490237] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K[concert_id] + "for " + std::to_string(purchase_total);\n'}
+[1.490264] (concert_nodes) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.492532] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.492604] (concert_nodes) StderrLine: {'line': b'   51 |             uint32_t purchase_total = request->quantity * \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K[request->concert_id];\n'}
+[1.492632] (concert_nodes) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.493162] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprices_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.493208] (concert_nodes) StderrLine: {'line': b'   51 |             uint32_t purchase_total = request->quantity * \x1b[01;31m\x1b[Kprices_\x1b[m\x1b[K[request->concert_id];\n'}
+[1.493231] (concert_nodes) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.494980] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_id\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.495034] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + concert_names_[\x1b[01;31m\x1b[Kconcert_id\x1b[m\x1b[K] + "for " + std::to_string(purchase_total);\n'}
+[1.495065] (concert_nodes) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.498268] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.498336] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K[concert_id] + "for " + std::to_string(purchase_total);\n'}
+[1.498360] (concert_nodes) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.498910] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_names_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.498950] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + \x1b[01;31m\x1b[Kconcert_names_\x1b[m\x1b[K[concert_id] + "for " + std::to_string(purchase_total);\n'}
+[1.498972] (concert_nodes) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.503118] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_id\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.503186] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + concert_names_[\x1b[01;31m\x1b[Kconcert_id\x1b[m\x1b[K] + "for " + std::to_string(purchase_total);\n'}
+[1.503212] (concert_nodes) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.503828] (concert_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kconcert_id\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.503872] (concert_nodes) StderrLine: {'line': b'   54 |                                 " tickets for " + concert_names_[\x1b[01;31m\x1b[Kconcert_id\x1b[m\x1b[K] + "for " + std::to_string(purchase_total);\n'}
+[1.503894] (concert_nodes) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.549133] (-) TimerEvent: {}
+[1.655155] (-) TimerEvent: {}
+[1.761136] (-) TimerEvent: {}
+[1.863721] (-) TimerEvent: {}
+[1.965189] (-) TimerEvent: {}
+[2.071144] (-) TimerEvent: {}
+[2.177163] (-) TimerEvent: {}
+[2.275306] (concert_nodes) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/buy_service.dir/build.make:76: CMakeFiles/buy_service.dir/src/server.cpp.o] Error 1\n'}
+[2.275650] (concert_nodes) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/buy_service.dir/all] Error 2\n'}
+[2.275728] (concert_nodes) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[2.278298] (-) TimerEvent: {}
+[2.287013] (concert_nodes) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1\n'}
+[2.287307] (concert_nodes) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/subscriber.dir/all] Error 2\n'}
+[2.300526] (concert_nodes) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1\n'}
+[2.300720] (concert_nodes) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/publisher.dir/all] Error 2\n'}
+[2.384112] (-) TimerEvent: {}
+[2.490127] (-) TimerEvent: {}
+[2.591143] (-) TimerEvent: {}
+[2.692540] (-) TimerEvent: {}
+[2.794133] (-) TimerEvent: {}
+[2.900111] (-) TimerEvent: {}
+[3.002089] (-) TimerEvent: {}
+[3.104515] (-) TimerEvent: {}
+[3.210120] (-) TimerEvent: {}
+[3.313835] (-) TimerEvent: {}
+[3.417741] (-) TimerEvent: {}
+[3.520997] (-) TimerEvent: {}
+[3.548697] (concert_nodes) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable buy_client\x1b[0m\n'}
+[3.626115] (-) TimerEvent: {}
+[3.678491] (concert_nodes) StdoutLine: {'line': b'[ 62%] Built target buy_client\n'}
+[3.678923] (concert_nodes) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.680677] (concert_nodes) CommandEnded: {'returncode': 2}
+[3.684306] (concert_nodes) JobEnded: {'identifier': 'concert_nodes', 'rc': 2}
+[3.695895] (-) EventReactorShutdown: {}

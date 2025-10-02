@@ -1,0 +1,11 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.026s] [ 50%] Built target customer
+[0.028s] [ 75%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.886s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kexecute[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<interfaces::action::TicketSale> >)[m[K’:
+[0.886s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:99:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kreturn[m[K’
+[0.886s]    99 |             [01;31m[Kreturn[m[K;
+[0.886s]       |             [01;31m[K^~~~~~[m[K
+[1.454s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+[1.454s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+[1.454s] gmake: *** [Makefile:146: all] Error 2
+[1.455s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '2': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11

@@ -1,0 +1,38 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:36:72:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kconst char [21][m[K’ and ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} to binary ‘[01m[Koperator<<[m[K’
+   36 |                 RCLCPP_INFO(this->get_logger(), [32m[K"Publishing info for "[m[K [01;31m[K<<[m[K [34m[Kmessage.concert_count[m[K  << " concerts.");
+      |                                                 [32m[K~~~~~~~~~~~~~~~~~~~~~~[m[K [01;31m[K^~[m[K [34m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                 [32m[K|[m[K                                 [34m[K|[m[K
+      |                                                 [32m[Kconst char [21][m[K                   [34m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type {aka unsigned int}[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:36:72:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kconst char [21][m[K’ and ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} to binary ‘[01m[Koperator<<[m[K’
+   36 |                 RCLCPP_INFO(this->get_logger(), [32m[K"Publishing info for "[m[K [01;31m[K<<[m[K [34m[Kmessage.concert_count[m[K  << " concerts.");
+      |                                                 [32m[K~~~~~~~~~~~~~~~~~~~~~~[m[K [01;31m[K^~[m[K [34m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                 [32m[K|[m[K                                 [34m[K|[m[K
+      |                                                 [32m[Kconst char [21][m[K                   [34m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type {aka unsigned int}[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:36:72:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kconst char [21][m[K’ and ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} to binary ‘[01m[Koperator<<[m[K’
+   36 |                 RCLCPP_INFO(this->get_logger(), [32m[K"Publishing info for "[m[K [01;31m[K<<[m[K [34m[Kmessage.concert_count[m[K  << " concerts.");
+      |                                                 [32m[K~~~~~~~~~~~~~~~~~~~~~~[m[K [01;31m[K^~[m[K [34m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                 [32m[K|[m[K                                 [34m[K|[m[K
+      |                                                 [32m[Kconst char [21][m[K                   [34m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_count_type {aka unsigned int}[m[K
+gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/publisher.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/buy_service.dir/build.make:76: CMakeFiles/buy_service.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/buy_service.dir/all] Error 2
+gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/subscriber.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

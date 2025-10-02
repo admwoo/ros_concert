@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from interfaces/srv/BuyTicket.srv
+// generated code does not contain a copyright notice
+
+
+module interfaces {
+  module srv {
+    struct BuyTicket_Request {
+      uint32 id;
+
+      uint32 customer_id;
+
+      uint32 concert_id;
+
+      uint32 quantity;
+
+      uint32 price;
+    };
+    struct BuyTicket_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

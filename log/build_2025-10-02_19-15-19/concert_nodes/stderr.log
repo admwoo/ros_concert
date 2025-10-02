@@ -1,0 +1,13 @@
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst interfaces::msg::ConcertInfo[m[K’ {aka ‘[01m[Kconst struct interfaces::msg::ConcertInfo_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kconcert_countl[m[K’; did you mean ‘[01m[Kconcert_count[m[K’?
+   21 |                 for (int i = 0; i < msg.[01;31m[Kconcert_countl[m[K ++i) {
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                                         [32m[Kconcert_count[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Ki[m[K’
+   21 |                 for (int i = 0; i < msg.concert_countl ++[01;31m[Ki[m[K) {
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:58:[m[K [01;35m[Kwarning: [m[Kfor increment expression has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+gmake[2]: *** [CMakeFiles/customer.dir/build.make:76: CMakeFiles/customer.dir/src/customer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/customer.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

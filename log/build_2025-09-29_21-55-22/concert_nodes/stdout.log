@@ -1,0 +1,4 @@
+[ 37%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/buy_client.dir/src/customer.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o[0m

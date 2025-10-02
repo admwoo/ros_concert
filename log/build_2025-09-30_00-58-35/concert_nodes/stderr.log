@@ -1,0 +1,7 @@
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In member function ‘[01m[Kvoid Customer::[01;32m[Kbuy_tickets[m[K(uint32_t, uint32_t)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:45:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult_future[m[K’ was not declared in this scope
+   45 |             auto status = [01;31m[Kresult_future[m[K.wait_for(std::chrono::seconds(5));
+      |                           [01;31m[K^~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/customer.dir/build.make:76: CMakeFiles/customer.dir/src/customer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/customer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,24 @@
+[ 75%] Built target publish_concert_info
+[ 75%] [32mBuilding CXX object CMakeFiles/subscribe_concert_info.dir/src/subscribe_concert_info.cpp.o[0m
+[100%] [32m[1mLinking CXX executable subscribe_concert_info[0m
+[100%] Built target subscribe_concert_info
+-- Install configuration: ""
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/lib/concert_nodes/publish_concert_info
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/src/install/concert_nodes/lib/concert_nodes/publish_concert_info" to ""
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/lib/concert_nodes/subscribe_concert_info
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/src/install/concert_nodes/lib/concert_nodes/subscribe_concert_info" to ""
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/ament_index/resource_index/package_run_dependencies/concert_nodes
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/ament_index/resource_index/parent_prefix_path/concert_nodes
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.sh
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.dsv
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/environment/path.sh
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/environment/path.dsv
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/local_setup.bash
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/local_setup.sh
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/local_setup.zsh
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/local_setup.dsv
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/package.dsv
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/ament_index/resource_index/packages/concert_nodes
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig.cmake
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig-version.cmake
+-- Installing: /home/wbk/concert_ws/src/install/concert_nodes/share/concert_nodes/package.xml

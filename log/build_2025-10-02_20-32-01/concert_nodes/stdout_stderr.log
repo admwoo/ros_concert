@@ -1,0 +1,34 @@
+[ 50%] Built target customer
+[ 75%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:159:9:[m[K [01;31m[Kerror: [m[Kinvalid use of qualified-name ‘[01m[Krclcpp::Publisher<interfaces::msg::ConcertInfo_<std::allocator<void> > >::SharedPtr[m[K’
+  159 |         [01;31m[Krclcpp[m[K::Publisher<interfaces::msg::ConcertInfo>::SharedPtr publisher_;
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:159:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  159 | s::msg::ConcertInfo>::[01;31m[KSharedPtr[m[K publisher_;
+      |                       [01;31m[K^~~~~~~~~[m[K
+      |                                [32m[K;[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:159:68:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ does not name a type; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+  159 | ncertInfo>::SharedPtr [01;31m[Kpublisher_[m[K;
+      |                       [01;31m[K^~~~~~~~~~[m[K
+      |                       [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:22:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   22 |             [01;31m[Kpublisher_[m[K =
+      |             [01;31m[K^~~~~~~~~~[m[K
+      |             [32m[Krmw_publisher_t[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:77:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass ConcertServer[m[K’ has no member named ‘[01m[Kpublisher_[m[K’
+   77 |                 this->[01;31m[Kpublisher_[m[K->publish(message);
+      |                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kexecute[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<interfaces::action::TicketSale> >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:110:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_name_[m[K’ was not declared in this scope; did you mean ‘[01m[Kconcert_names_[m[K’?
+  110 |             [01;31m[Kconcert_name_[m[K.push_back(goal->concert_name)
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+      |             [32m[Kconcert_names_[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:126:21:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCP_INFO[m[K’ was not declared in this scope; did you mean ‘[01m[KRCLCPP_INFO[m[K’?
+  126 |                     [01;31m[KRCLCP_INFO[m[K(this->get_logger(), "Goal canceled");
+      |                     [01;31m[K^~~~~~~~~~[m[K
+      |                     [32m[KRCLCPP_INFO[m[K
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

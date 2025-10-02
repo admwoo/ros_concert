@@ -1,0 +1,6 @@
+[01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/wbk/concert_ws/src/interfaces/src/publish_concert_info.cpp: No such file or directory
+compilation terminated.
+gmake[2]: *** [CMakeFiles/publish_concert_info.dir/build.make:76: CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:185: CMakeFiles/publish_concert_info.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

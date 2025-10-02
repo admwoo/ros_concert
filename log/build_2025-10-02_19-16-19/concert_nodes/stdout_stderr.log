@@ -1,0 +1,12 @@
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/customer.dir/src/customer.cpp.o[0m
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:22:[m[K [01;31m[Kerror: [m[Ktwo or more data types in declaration of ‘[01m[Ki[m[K’
+   21 |                 for ([01;31m[Kuint32_t[m[K int i = 0; i < msg.concert_count; ++i) {
+      |                      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:42:[m[K [01;31m[Kerror: [m[K‘[01m[Ki[m[K’ was not declared in this scope
+   21 |                 for (uint32_t int i = 0; [01;31m[Ki[m[K < msg.concert_count; ++i) {
+      |                                          [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/customer.dir/build.make:76: CMakeFiles/customer.dir/src/customer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/customer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,66 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "interfaces/action/TicketSale_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "interfaces/action/TicketSale_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "interfaces/action/TicketSale_Result",
+        "fields": [
+          {
+            "name": "sale_count",
+            "type": {
+              "type_id": 7,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "revenue",
+            "type": {
+              "type_id": 7,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "interfaces/action/TicketSale_GetResult_Response",
+      "hash_string": "RIHS01_7a43f384302ce45300fe2f00ca77b4c6ecaddcadb5b9f0191c860deec894b2cc"
+    },
+    {
+      "type_name": "interfaces/action/TicketSale_Result",
+      "hash_string": "RIHS01_a42d685c2334b7b92ca9fc4472ab6d35d1e8d21c56222d0593574ad3a48b3bab"
+    }
+  ]
+}

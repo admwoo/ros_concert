@@ -1,0 +1,28 @@
+[0.005s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11
+[0.045s] [  2%] Built target interfaces__rosidl_generator_type_description
+[0.050s] [  2%] Built target ament_cmake_python_copy_interfaces
+[0.055s] [  5%] Built target interfaces__cpp
+[0.056s] [ 19%] Built target interfaces__rosidl_generator_c
+[0.067s] [ 27%] Built target interfaces__rosidl_typesupport_c
+[0.068s] [ 36%] Built target interfaces__rosidl_typesupport_introspection_c
+[0.068s] [ 44%] Built target interfaces__rosidl_typesupport_fastrtps_c
+[0.069s] [ 52%] Built target interfaces__rosidl_typesupport_fastrtps_cpp
+[0.070s] [ 61%] Built target interfaces__rosidl_typesupport_cpp
+[0.070s] [ 69%] Built target interfaces__rosidl_typesupport_introspection_cpp
+[0.078s] [ 69%] Built target interfaces
+[0.082s] [ 72%] [32mBuilding CXX object CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o[0m
+[0.085s] [01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/wbk/concert_ws/src/interfaces/src/publish_concert_info.cpp: No such file or directory
+[0.085s] compilation terminated.
+[0.086s] gmake[2]: *** [CMakeFiles/publish_concert_info.dir/build.make:76: CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o] Error 1
+[0.086s] gmake[1]: *** [CMakeFiles/Makefile2:185: CMakeFiles/publish_concert_info.dir/all] Error 2
+[0.086s] gmake[1]: *** Waiting for unfinished jobs....
+[0.086s] [ 75%] Built target interfaces__py
+[0.124s] running egg_info
+[0.128s] writing interfaces.egg-info/PKG-INFO
+[0.128s] writing dependency_links to interfaces.egg-info/dependency_links.txt
+[0.128s] writing top-level names to interfaces.egg-info/top_level.txt
+[0.139s] reading manifest file 'interfaces.egg-info/SOURCES.txt'
+[0.139s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[0.151s] [ 75%] Built target ament_cmake_python_build_interfaces_egg
+[0.151s] gmake: *** [Makefile:146: all] Error 2
+[0.152s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11

@@ -1,0 +1,38 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from interfaces/action/TicketSale.action
+// generated code does not contain a copyright notice
+
+
+module interfaces {
+  module action {
+    struct TicketSale_Goal {
+      uint32 id;
+
+      uint32 musn_id;
+
+      string musn_name;
+
+      string concert_name;
+
+      string concert_date;
+
+      uint32 quantity;
+
+      uint32 price;
+
+      uint32 duration;
+    };
+    struct TicketSale_Result {
+      uint32 sale_count;
+
+      uint32 revenue;
+    };
+    struct TicketSale_Feedback {
+      uint32 sale_count;
+
+      uint32 revenue;
+
+      uint32 remng_duration;
+    };
+  };
+};

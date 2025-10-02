@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:11 (find_pacakage):
+  Unknown CMake command "find_pacakage".
+
+[0m

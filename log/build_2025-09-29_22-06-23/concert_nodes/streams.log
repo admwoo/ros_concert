@@ -1,0 +1,54 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.030s] [ 25%] Built target buy_client
+[0.031s] [ 50%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o[0m
+[0.031s] [ 50%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o[0m
+[0.032s] [ 62%] [32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o[0m
+[0.183s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:146:[m[K [01;31m[Kerror: [m[Kmacro "RCLCPP_INFO_STREAM" passed 4 arguments, but takes just 2
+[0.183s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), "Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id[01;31m[K)[m[K;
+[0.183s]       |                                                                                                                                                  [01;31m[K^[m[K
+[0.183s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:146:[m[K [01;31m[Kerror: [m[Kmacro "RCLCPP_INFO_STREAM" passed 4 arguments, but takes just 2
+[0.183s]    45 | Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id[01;31m[K)[m[K;
+[0.183s]       |                                                                                              [01;31m[K^[m[K
+[0.183s] 
+[0.183s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:146:[m[K [01;31m[Kerror: [m[Kmacro "RCLCPP_INFO_STREAM" passed 4 arguments, but takes just 2
+[0.183s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), "Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id[01;31m[K)[m[K;
+[0.183s]       |                                                                                                                                                  [01;31m[K^[m[K
+[0.183s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[0.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[0.183s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[0.183s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:708:[m[K [01;36m[Knote: [m[Kmacro "RCLCPP_INFO_STREAM" defined here
+[0.183s]   708 | #define RCLCPP_INFO_STREAM(logger, stream_arg) \
+[0.183s]       | 
+[0.183s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[0.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[0.183s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[0.183s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:708:[m[K [01;36m[Knote: [m[Kmacro "RCLCPP_INFO_STREAM" defined here
+[0.183s]   708 | #define RCLCPP_INFO_STREAM(logger, stream_arg) \
+[0.183s]       | 
+[0.183s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[0.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[0.184s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[0.184s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:708:[m[K [01;36m[Knote: [m[Kmacro "RCLCPP_INFO_STREAM" defined here
+[0.184s]   708 | #define RCLCPP_INFO_STREAM(logger, stream_arg) \
+[0.184s]       | 
+[1.216s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.216s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:13:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFO_STREAM[m[K’ was not declared in this scope
+[1.216s]    45 |             [01;31m[KRCLCPP_INFO_STREAM[m[K(this->get_logger(), "Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id);
+[1.216s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[1.217s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.217s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:13:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFO_STREAM[m[K’ was not declared in this scope
+[1.217s]    45 |             [01;31m[KRCLCPP_INFO_STREAM[m[K(this->get_logger(), "Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id);
+[1.217s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[1.217s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.218s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:13:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFO_STREAM[m[K’ was not declared in this scope
+[1.218s]    45 |             [01;31m[KRCLCPP_INFO_STREAM[m[K(this->get_logger(), "Received request to buy %u tickets for concert id %u", request->quantity, request->concert_id);
+[1.218s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[1.908s] gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1
+[1.908s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/publisher.dir/all] Error 2
+[1.908s] gmake[1]: *** Waiting for unfinished jobs....
+[1.908s] gmake[2]: *** [CMakeFiles/buy_service.dir/build.make:76: CMakeFiles/buy_service.dir/src/server.cpp.o] Error 1
+[1.908s] gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/buy_service.dir/all] Error 2
+[1.909s] gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1
+[1.909s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/subscriber.dir/all] Error 2
+[1.910s] gmake: *** [Makefile:146: all] Error 2
+[1.911s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '2': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11

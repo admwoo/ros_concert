@@ -1,0 +1,10 @@
+[31mCMake Error at CMakeLists.txt:14 (install):
+  install TARGETS given target "publish_concert_info" which does not exist.
+
+[0m
+[31mCMake Error at CMakeLists.txt:42 (target_link_libraries):
+  Cannot specify link libraries for target "publish_concert_info" which is
+  not built by this project.
+
+[0m
+gmake: *** [Makefile:856: cmake_check_build_system] Error 1

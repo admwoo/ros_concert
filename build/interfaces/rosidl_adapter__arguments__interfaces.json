@@ -1,0 +1,8 @@
+{
+  "package_name": "interfaces",
+  "non_idl_tuples": [
+    "/home/wbk/concert_ws/src/interfaces:msg/ConcertInfo.msg",
+    "/home/wbk/concert_ws/src/interfaces:srv/BuyTicket.srv",
+    "/home/wbk/concert_ws/src/interfaces:action/TicketSale.action"
+  ]
+}

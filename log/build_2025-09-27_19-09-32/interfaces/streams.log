@@ -1,0 +1,105 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces
+[0.009s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.083s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.084s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.097s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.109s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.109s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.135s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.135s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.159s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.183s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.382s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.520s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.694s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.697s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.739s] -- Found PythonExtra: /usr/bin/python3  
+[0.937s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[0.953s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.953s] -- Configured cppcheck include dirs: 
+[0.954s] -- Configured cppcheck exclude dirs and/or files: 
+[0.954s] -- Added test 'lint_cmake' to check CMake code style
+[0.955s] -- Added test 'uncrustify' to check C / C++ code style
+[0.955s] -- Configured uncrustify additional arguments: 
+[0.956s] -- Added test 'xmllint' to check XML markup files
+[0.959s] -- Configuring done (1.0s)
+[0.976s] -- Generating done (0.0s)
+[0.981s] -- Build files have been written to: /home/wbk/concert_ws/build/interfaces
+[0.984s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces
+[0.985s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11
+[1.002s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[1.005s] [  2%] Built target ament_cmake_python_copy_interfaces
+[1.073s] running egg_info
+[1.073s] creating interfaces.egg-info
+[1.077s] writing interfaces.egg-info/PKG-INFO
+[1.077s] writing dependency_links to interfaces.egg-info/dependency_links.txt
+[1.077s] writing top-level names to interfaces.egg-info/top_level.txt
+[1.077s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[1.088s] reading manifest file 'interfaces.egg-info/SOURCES.txt'
+[1.089s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[1.091s] [  2%] Built target interfaces__rosidl_generator_type_description
+[1.095s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.099s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.102s] [  8%] Built target ament_cmake_python_build_interfaces_egg
+[1.201s] [  8%] Built target interfaces__cpp
+[1.210s] [ 13%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/concert_info__description.c.o[0m
+[1.210s] [ 13%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/concert_info__functions.c.o[0m
+[1.210s] [ 16%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/concert_info__type_support.c.o[0m
+[1.250s] [ 19%] [32m[1mLinking C shared library libinterfaces__rosidl_generator_c.so[0m
+[1.265s] [ 19%] Built target interfaces__rosidl_generator_c
+[1.269s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.270s] [ 22%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.270s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.270s] [ 30%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.270s] [ 33%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.271s] [ 36%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.383s] [ 38%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/concert_info__type_support.cpp.o[0m
+[1.390s] [ 41%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/concert_info__type_support.cpp.o[0m
+[1.394s] [ 44%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/concert_info__type_support.cpp.o[0m
+[1.396s] [ 47%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/concert_info__type_support.cpp.o[0m
+[1.400s] [ 50%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/concert_info__type_support.c.o[0m
+[1.403s] [ 52%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/concert_info__type_support_c.cpp.o[0m
+[1.417s] [ 55%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_c.so[0m
+[1.427s] [ 58%] [32m[1mLinking C shared library libinterfaces__rosidl_typesupport_introspection_c.so[0m
+[1.437s] [ 58%] Built target interfaces__rosidl_typesupport_c
+[1.440s] [ 58%] Built target interfaces__rosidl_typesupport_introspection_c
+[1.574s] [ 61%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_cpp.so[0m
+[1.595s] [ 61%] Built target interfaces__rosidl_typesupport_cpp
+[1.604s] [ 63%] [32mBuilding CXX object CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o[0m
+[1.613s] [ 66%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_introspection_cpp.so[0m
+[1.644s] [ 66%] Built target interfaces__rosidl_typesupport_introspection_cpp
+[1.657s] [ 69%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_c.so[0m
+[1.677s] [ 72%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.687s] [ 72%] Built target interfaces__rosidl_typesupport_fastrtps_c
+[1.706s] [ 72%] Built target interfaces__rosidl_typesupport_fastrtps_cpp
+[1.713s] [ 72%] Built target interfaces
+[1.720s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.850s] [ 75%] Built target interfaces__py
+[1.857s] [ 77%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_concert_info_s.c.o[0m
+[1.937s] [ 80%] [32m[1mLinking C shared library libinterfaces__rosidl_generator_py.so[0m
+[1.953s] [ 80%] Built target interfaces__rosidl_generator_py
+[1.961s] [ 88%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[1.961s] [ 88%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[1.961s] [ 88%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[2.004s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[2.004s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_c.so[0m
+[2.004s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[2.016s] [ 97%] Built target interfaces_s__rosidl_typesupport_fastrtps_c
+[2.016s] [ 97%] Built target interfaces_s__rosidl_typesupport_introspection_c
+[2.016s] [ 97%] Built target interfaces_s__rosidl_typesupport_c
+[2.487s] [01m[K/home/wbk/concert_ws/src/interfaces/src/publish_concert_info.cpp:[m[K In constructor ‘[01m[KConcertInfoPublisher::[01;32m[KConcertInfoPublisher[m[K()[m[K’:
+[2.488s] [01m[K/home/wbk/concert_ws/src/interfaces/src/publish_concert_info.cpp:15:61:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KConcertInfoPublisher::create_publisher<interfaces::msg::ConcertInfo>(const char [13])[m[K’
+[2.488s]    15 |         [01;31m[Kthis->create_publisher<interfaces::msg::ConcertInfo>("concert_info")[m[K;
+[2.488s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[2.488s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.488s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.488s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[2.488s]                  from [01m[K/home/wbk/concert_ws/src/interfaces/src/publish_concert_info.cpp:4[m[K:
+[2.488s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[2.488s]   197 |   [01;36m[Kcreate_publisher[m[K(
+[2.488s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[2.488s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+[2.751s] gmake[2]: *** [CMakeFiles/publish_concert_info.dir/build.make:76: CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o] Error 1
+[2.751s] gmake[1]: *** [CMakeFiles/Makefile2:185: CMakeFiles/publish_concert_info.dir/all] Error 2
+[2.751s] gmake: *** [Makefile:146: all] Error 2
+[2.752s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '2': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11

@@ -1,0 +1,31 @@
+[0.003s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.013s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.091s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.101s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.105s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.109s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.115s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.141s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.142s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.166s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.190s] -- Found interfaces: 0.0.0 (/home/wbk/concert_ws/install/interfaces/share/interfaces/cmake)
+[0.218s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[0.218s]   By not providing "Findrclcpp_acton.cmake" in CMAKE_MODULE_PATH this project
+[0.218s]   has asked CMake to find a package configuration file provided by
+[0.218s]   "rclcpp_acton", but CMake did not find one.
+[0.218s] 
+[0.218s]   Could not find a package configuration file provided by "rclcpp_acton" with
+[0.218s]   any of the following names:
+[0.218s] 
+[0.218s]     rclcpp_actonConfig.cmake
+[0.218s]     rclcpp_acton-config.cmake
+[0.218s] 
+[0.218s]   Add the installation prefix of "rclcpp_acton" to CMAKE_PREFIX_PATH or set
+[0.218s]   "rclcpp_acton_DIR" to a directory containing one of the above files.  If
+[0.218s]   "rclcpp_acton" provides a separate development package or SDK, be sure it
+[0.218s]   has been installed.
+[0.218s] 
+[0.218s] [0m
+[0.218s] -- Configuring incomplete, errors occurred!
+[0.220s] gmake: *** [Makefile:308: cmake_check_build_system] Error 1
+[0.220s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '2': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11

@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0d6180fa4111a0ee3faa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "concert_nodes",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "concert_nodes_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-concert_nodes_uninstall-11dbedb426e296fe0ef9.json",
+					"name" : "concert_nodes_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "publish_concert_info::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-publish_concert_info-c59f5a8a897f526a3acb.json",
+					"name" : "publish_concert_info",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "subscribe_concert_info::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-subscribe_concert_info-92ae1043967668c7673f.json",
+					"name" : "subscribe_concert_info",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-28a2784aedc3d09d5fc3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wbk/concert_ws/src/build/concert_nodes",
+		"source" : "/home/wbk/concert_ws/src/concert_nodes"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

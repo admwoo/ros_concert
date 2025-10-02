@@ -1,0 +1,8 @@
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In constructor ‘[01m[KConcertServer::[01;32m[KConcertServer[m[K(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:20:50:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   20 |         ConcertServer([01;35m[Kconst rclcpp::NodeOptions& options = rclcpp::NodeOptions()[m[K)
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kexecute[m[K(std::shared_ptr<rclcpp_action::ServerGoalHandle<interfaces::action::TicketSale> >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:97:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   97 |         void execute([01;35m[Kconst std::shared_ptr<GoalHandleTicketSale> goal_handle[m[K) {
+      |                      [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K

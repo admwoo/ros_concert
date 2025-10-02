@@ -1,0 +1,12 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces
+[0.010s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.087s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.090s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.117s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.139s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.141s] [31mCMake Error at CMakeLists.txt:11 (find_pacakage):
+[0.141s]   Unknown CMake command "find_pacakage".
+[0.141s] 
+[0.141s] [0m
+[0.141s] -- Configuring incomplete, errors occurred!
+[0.142s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '1': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces

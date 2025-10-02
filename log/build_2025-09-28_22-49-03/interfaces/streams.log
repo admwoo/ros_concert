@@ -1,0 +1,29 @@
+[0.005s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11
+[0.020s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.030s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.064s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.065s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.079s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.091s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.092s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.120s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.120s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.145s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.172s] [31mCMake Error at CMakeLists.txt:14 (install):
+[0.172s]   install TARGETS given target "publish_concert_info" which does not exist.
+[0.172s] 
+[0.172s] [0m
+[0.172s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.269s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.299s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.337s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.338s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.450s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[0.453s] [31mCMake Error at CMakeLists.txt:42 (target_link_libraries):
+[0.454s]   Cannot specify link libraries for target "publish_concert_info" which is
+[0.454s]   not built by this project.
+[0.454s] 
+[0.454s] [0m
+[0.454s] -- Configuring incomplete, errors occurred!
+[0.456s] gmake: *** [Makefile:856: cmake_check_build_system] Error 1
+[0.457s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/interfaces -- -j11 -l11

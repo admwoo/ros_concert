@@ -1,0 +1,199 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.033s] [ 50%] [32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o[0m
+[0.033s] [ 50%] [32mBuilding CXX object CMakeFiles/buy_client.dir/src/customer.cpp.o[0m
+[0.033s] [ 50%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o[0m
+[0.033s] [ 50%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o[0m
+[1.256s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.256s]    63 |         std::string concert_names_[[01;31m[Kconcert_count_[m[K] = {"Lollapalooza", "Coachella", "The Big House"};
+[1.256s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.256s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.256s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.256s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.256s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.256s]    64 |         std::string musn_names_[[01;31m[Kconcert_count_[m[K] = {"Various Artists", "Various Artists", "Zach Bryan"};
+[1.256s]       |                                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.256s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.257s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.257s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.257s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.257s]    65 |         std::string concert_dates_[[01;31m[Kconcert_count_[m[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+[1.257s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.257s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.257s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.257s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.257s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.257s]    66 |         uint32_t prices_[[01;31m[Kconcert_count_[m[K] = {415, 649, 170};
+[1.257s]       |                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.257s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.257s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.257s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.261s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_[m[K’ was not declared in this scope; did you mean ‘[01m[Kucontext_t[m[K’?
+[1.261s]    67 |         uint32_t remng_durations_[[01;31m[Kconcert_[m[K] = {307, 195, 0};
+[1.261s]       |                                   [01;31m[K^~~~~~~~[m[K
+[1.261s]       |                                   [32m[Kucontext_t[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.264s]    63 |         std::string concert_names_[[01;31m[Kconcert_count_[m[K] = {"Lollapalooza", "Coachella", "The Big House"};
+[1.264s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.264s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.264s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.264s]    64 |         std::string musn_names_[[01;31m[Kconcert_count_[m[K] = {"Various Artists", "Various Artists", "Zach Bryan"};
+[1.264s]       |                                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.264s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.264s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.264s]    65 |         std::string concert_dates_[[01;31m[Kconcert_count_[m[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+[1.264s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.264s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.264s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.265s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.265s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.265s]    66 |         uint32_t prices_[[01;31m[Kconcert_count_[m[K] = {415, 649, 170};
+[1.265s]       |                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.265s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.265s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.265s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.265s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.265s]    63 |         std::string concert_names_[[01;31m[Kconcert_count_[m[K] = {"Lollapalooza", "Coachella", "The Big House"};
+[1.265s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.265s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.265s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.265s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.265s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:33:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.266s]    64 |         std::string musn_names_[[01;31m[Kconcert_count_[m[K] = {"Various Artists", "Various Artists", "Zach Bryan"};
+[1.266s]       |                                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.266s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.266s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.266s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.266s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:36:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.266s]    65 |         std::string concert_dates_[[01;31m[Kconcert_count_[m[K] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+[1.266s]       |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.266s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.266s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.266s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.266s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:26:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static data member ‘[01m[KConcertServer::concert_count_[m[K’
+[1.266s]    66 |         uint32_t prices_[[01;31m[Kconcert_count_[m[K] = {415, 649, 170};
+[1.266s]       |                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.266s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:62:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[1.266s]    62 |         uint32_t [01;36m[Kconcert_count_[m[K = 3;
+[1.266s]       |                  [01;36m[K^~~~~~~~~~~~~~[m[K
+[1.269s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_[m[K’ was not declared in this scope; did you mean ‘[01m[Kucontext_t[m[K’?
+[1.269s]    67 |         uint32_t remng_durations_[[01;31m[Kconcert_[m[K] = {307, 195, 0};
+[1.269s]       |                                   [01;31m[K^~~~~~~~[m[K
+[1.269s]       |                                   [32m[Kucontext_t[m[K
+[1.270s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[1.270s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.270s]    31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+[1.270s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.270s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_[m[K’ was not declared in this scope; did you mean ‘[01m[Kucontext_t[m[K’?
+[1.270s]    67 |         uint32_t remng_durations_[[01;31m[Kconcert_[m[K] = {307, 195, 0};
+[1.270s]       |                                   [01;31m[K^~~~~~~~[m[K
+[1.270s]       |                                   [32m[Kucontext_t[m[K
+[1.275s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kmusn_names_[m[K’ was not declared in this scope
+[1.275s]    32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+[1.275s]       |                                      [01;31m[K^~~~~~~~~~~[m[K
+[1.278s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[1.278s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.278s]    31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+[1.278s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.279s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[1.279s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.279s]    31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+[1.279s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.281s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_dates_[m[K’ was not declared in this scope
+[1.281s]    33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+[1.281s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.283s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kmusn_names_[m[K’ was not declared in this scope
+[1.283s]    32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+[1.283s]       |                                      [01;31m[K^~~~~~~~~~~[m[K
+[1.284s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kmusn_names_[m[K’ was not declared in this scope
+[1.284s]    32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+[1.284s]       |                                      [01;31m[K^~~~~~~~~~~[m[K
+[1.286s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.286s]    34 |                 message.prices = [01;31m[Kprices_[m[K;
+[1.286s]       |                                  [01;31m[K^~~~~~~[m[K
+[1.289s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_dates_[m[K’ was not declared in this scope
+[1.289s]    33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+[1.289s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.290s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_dates_[m[K’ was not declared in this scope
+[1.290s]    33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+[1.290s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.292s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kremng_durations_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_duration_t[m[K’?
+[1.292s]    35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+[1.292s]       |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.292s]       |                                           [32m[Krmw_duration_t[m[K
+[1.294s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.294s]    34 |                 message.prices = [01;31m[Kprices_[m[K;
+[1.294s]       |                                  [01;31m[K^~~~~~~[m[K
+[1.295s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.295s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.295s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.295s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.295s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.295s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.295s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.295s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.295s]    34 |                 message.prices = [01;31m[Kprices_[m[K;
+[1.295s]       |                                  [01;31m[K^~~~~~~[m[K
+[1.300s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.300s]    51 |             uint32_t purchase_total = request->quantity * [01;31m[Kprices_[m[K[request->concert_id];
+[1.300s]       |                                                           [01;31m[K^~~~~~~[m[K
+[1.300s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kremng_durations_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_duration_t[m[K’?
+[1.300s]    35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+[1.300s]       |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.300s]       |                                           [32m[Krmw_duration_t[m[K
+[1.301s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kremng_durations_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_duration_t[m[K’?
+[1.301s]    35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+[1.301s]       |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.301s]       |                                           [32m[Krmw_duration_t[m[K
+[1.303s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.303s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.303s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.303s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.303s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.303s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.303s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.304s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.304s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.304s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.304s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.304s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.304s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.304s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.306s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.306s]    54 |                                 " tickets for " + [01;31m[Kconcert_names_[m[K[concert_id] + "for " + std::to_string(purchase_total);
+[1.306s]       |                                                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.308s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.308s]    51 |             uint32_t purchase_total = request->quantity * [01;31m[Kprices_[m[K[request->concert_id];
+[1.308s]       |                                                           [01;31m[K^~~~~~~[m[K
+[1.309s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:51:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kprices_[m[K’ was not declared in this scope
+[1.309s]    51 |             uint32_t purchase_total = request->quantity * [01;31m[Kprices_[m[K[request->concert_id];
+[1.309s]       |                                                           [01;31m[K^~~~~~~[m[K
+[1.311s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+[1.311s]    54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+[1.311s]       |                                                                  [01;31m[K^~~~~~~~~~[m[K
+[1.314s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.314s]    54 |                                 " tickets for " + [01;31m[Kconcert_names_[m[K[concert_id] + "for " + std::to_string(purchase_total);
+[1.314s]       |                                                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.315s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_names_[m[K’ was not declared in this scope
+[1.315s]    54 |                                 " tickets for " + [01;31m[Kconcert_names_[m[K[concert_id] + "for " + std::to_string(purchase_total);
+[1.315s]       |                                                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.319s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+[1.319s]    54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+[1.319s]       |                                                                  [01;31m[K^~~~~~~~~~[m[K
+[1.320s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+[1.320s]    54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+[1.320s]       |                                                                  [01;31m[K^~~~~~~~~~[m[K
+[2.091s] gmake[2]: *** [CMakeFiles/buy_service.dir/build.make:76: CMakeFiles/buy_service.dir/src/server.cpp.o] Error 1
+[2.091s] gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/buy_service.dir/all] Error 2
+[2.091s] gmake[1]: *** Waiting for unfinished jobs....
+[2.103s] gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1
+[2.103s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/subscriber.dir/all] Error 2
+[2.116s] gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1
+[2.116s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/publisher.dir/all] Error 2
+[3.365s] [ 62%] [32m[1mLinking CXX executable buy_client[0m
+[3.494s] [ 62%] Built target buy_client
+[3.495s] gmake: *** [Makefile:146: all] Error 2
+[3.497s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '2': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11

@@ -1,0 +1,55 @@
+[ 25%] Built target buy_client
+[ 37%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 75%] [32m[1mLinking CXX executable publisher[0m
+[ 87%] [32m[1mLinking CXX executable buy_service[0m
+[100%] [32m[1mLinking CXX executable subscriber[0m
+[100%] Built target publisher
+[100%] Built target buy_service
+[100%] Built target subscriber
+-- Install configuration: ""
+-- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/publisher
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/publisher" to ""
+-- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/subscriber
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/subscriber" to ""
+-- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_service
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_service" to ""
+-- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_client
+-- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_client" to ""
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/package_run_dependencies/concert_nodes
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/parent_prefix_path/concert_nodes
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.sh
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.sh
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.dsv
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.bash
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.sh
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.zsh
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.dsv
+-- Installing: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.dsv
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/packages/concert_nodes
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig.cmake
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig-version.cmake
+-- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.xml

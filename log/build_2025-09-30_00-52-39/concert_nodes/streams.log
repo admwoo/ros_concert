@@ -1,0 +1,27 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.027s] [ 50%] Built target server
+[0.029s] [ 75%] [32mBuilding CXX object CMakeFiles/customer.dir/src/customer.cpp.o[0m
+[2.990s] [100%] [32m[1mLinking CXX executable customer[0m
+[3.142s] [100%] Built target customer
+[3.146s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[3.147s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes
+[3.149s] -- Install configuration: ""
+[3.149s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/server
+[3.150s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/customer
+[3.152s] -- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/customer" to ""
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/package_run_dependencies/concert_nodes
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/parent_prefix_path/concert_nodes
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.sh
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.dsv
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.sh
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.dsv
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.bash
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.sh
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.zsh
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.dsv
+[3.152s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.dsv
+[3.152s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/packages/concert_nodes
+[3.153s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig.cmake
+[3.153s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig-version.cmake
+[3.153s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.xml
+[3.153s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes

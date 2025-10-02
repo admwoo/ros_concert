@@ -1,0 +1,4 @@
+source;share/concert_nodes/local_setup.bash
+source;share/concert_nodes/local_setup.dsv
+source;share/concert_nodes/local_setup.sh
+source;share/concert_nodes/local_setup.zsh

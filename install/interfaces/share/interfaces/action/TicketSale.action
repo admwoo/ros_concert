@@ -1,0 +1,15 @@
+uint32 id
+uint32 musn_id
+string musn_name
+string concert_name
+string concert_date
+uint32 quantity
+uint32 price
+uint32 duration
+---
+uint32 sale_count
+uint32 revenue
+---
+uint32 sale_count
+uint32 revenue
+uint32 remng_duration

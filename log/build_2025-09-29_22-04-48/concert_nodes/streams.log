@@ -1,0 +1,59 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.030s] [ 25%] Built target buy_client
+[0.031s] [ 37%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/server.cpp.o[0m
+[0.031s] [ 50%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/server.cpp.o[0m
+[0.032s] [ 62%] [32mBuilding CXX object CMakeFiles/buy_service.dir/src/server.cpp.o[0m
+[1.197s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.197s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.197s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.197s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.197s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.197s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.197s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.200s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.200s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.200s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.200s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.200s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.200s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.200s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.202s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.202s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.202s]                  from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[1.202s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[1.202s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.202s]    45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+[1.202s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.500s] [ 75%] [32m[1mLinking CXX executable publisher[0m
+[2.505s] [ 87%] [32m[1mLinking CXX executable buy_service[0m
+[2.520s] [100%] [32m[1mLinking CXX executable subscriber[0m
+[2.600s] [100%] Built target publisher
+[2.606s] [100%] Built target buy_service
+[2.615s] [100%] Built target subscriber
+[2.619s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[2.620s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes
+[2.623s] -- Install configuration: ""
+[2.623s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/publisher
+[2.624s] -- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/publisher" to ""
+[2.625s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/subscriber
+[2.626s] -- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/subscriber" to ""
+[2.626s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_service
+[2.626s] -- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_service" to ""
+[2.627s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_client
+[2.630s] -- Set non-toolchain portion of runtime path of "/home/wbk/concert_ws/install/concert_nodes/lib/concert_nodes/buy_client" to ""
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/package_run_dependencies/concert_nodes
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/parent_prefix_path/concert_nodes
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.sh
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/ament_prefix_path.dsv
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.sh
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/environment/path.dsv
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.bash
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.sh
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.zsh
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/local_setup.dsv
+[2.630s] -- Installing: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.dsv
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/ament_index/resource_index/packages/concert_nodes
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig.cmake
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/cmake/concert_nodesConfig-version.cmake
+[2.630s] -- Up-to-date: /home/wbk/concert_ws/install/concert_nodes/share/concert_nodes/package.xml
+[2.631s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/home/wbk/concert_ws/install/concert_nodes:/opt/ros/jazzy /usr/bin/cmake --install /home/wbk/concert_ws/build/concert_nodes

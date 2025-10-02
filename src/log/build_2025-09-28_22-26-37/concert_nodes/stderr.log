@@ -1,0 +1,16 @@
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:8:37:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kclass[m[K’
+    8 | using namespace std::chrono_literals
+      |                                     [01;31m[K^[m[K
+      |                                     [32m[K;[m[K
+    9 | 
+   10 | [32m[Kclass[m[K ConcertInfoSubscriber : public rclcpp::Node {
+      | [32m[K~~~~~[m[K                                
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:[m[K In constructor ‘[01m[KConcertInfoSubscriber::[01;32m[KConcertInfoSubscriber[m[K()[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:20:7:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription[m[K’ was not declared in this scope; did you mean ‘[01m[Ksubscription_[m[K’?
+   20 |       [01;31m[Ksubscription[m[K = this->create_subscription<interfaces::msg::ConcertInfo>("topic", 10, topic_callback);
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+      |       [32m[Ksubscription_[m[K
+gmake[2]: *** [CMakeFiles/subscribe_concert_info.dir/build.make:76: CMakeFiles/subscribe_concert_info.dir/src/subscribe_concert_info.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/subscribe_concert_info.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

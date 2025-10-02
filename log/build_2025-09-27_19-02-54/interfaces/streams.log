@@ -1,0 +1,7 @@
+[0.007s] Invoking command in '/home/wbk/concert_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces
+[0.062s] [31mCMake Error at CMakeLists.txt:19:
+[0.062s]   Parse error.  Expected a command name, got right paren with text ")".
+[0.062s] 
+[0.062s] [0m
+[0.063s] -- Configuring incomplete, errors occurred!
+[0.068s] Invoked command in '/home/wbk/concert_ws/build/interfaces' returned '1': CMAKE_PREFIX_PATH=/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/install/interfaces

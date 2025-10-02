@@ -1,0 +1,19 @@
+[0.004s] Invoking command in '/home/wbk/concert_ws/build/concert_nodes': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11
+[0.028s] [ 25%] [32mBuilding CXX object CMakeFiles/customer.dir/src/customer.cpp.o[0m
+[0.030s] [ 50%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[1.002s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In lambda function:
+[1.002s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst interfaces::msg::ConcertInfo[m[K’ {aka ‘[01m[Kconst struct interfaces::msg::ConcertInfo_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kconcert_countl[m[K’; did you mean ‘[01m[Kconcert_count[m[K’?
+[1.002s]    21 |                 for (int i = 0; i < msg.[01;31m[Kconcert_countl[m[K ++i) {
+[1.002s]       |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.002s]       |                                         [32m[Kconcert_count[m[K
+[1.002s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Ki[m[K’
+[1.002s]    21 |                 for (int i = 0; i < msg.concert_countl ++[01;31m[Ki[m[K) {
+[1.002s]       |                                                          [01;31m[K^[m[K
+[1.002s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:21:58:[m[K [01;35m[Kwarning: [m[Kfor increment expression has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.975s] gmake[2]: *** [CMakeFiles/customer.dir/build.make:76: CMakeFiles/customer.dir/src/customer.cpp.o] Error 1
+[1.976s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/customer.dir/all] Error 2
+[1.976s] gmake[1]: *** Waiting for unfinished jobs....
+[2.443s] [ 75%] [32m[1mLinking CXX executable server[0m
+[2.530s] [ 75%] Built target server
+[2.531s] gmake: *** [Makefile:146: all] Error 2
+[2.532s] Invoked command in '/home/wbk/concert_ws/build/concert_nodes' returned '2': AMENT_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wbk/concert_ws/install/interfaces:/opt/ros/jazzy LD_LIBRARY_PATH=/home/wbk/concert_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wbk/concert_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wbk/concert_ws/build/concert_nodes -- -j11 -l11

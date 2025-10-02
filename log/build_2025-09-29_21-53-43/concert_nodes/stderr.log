@@ -1,0 +1,485 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:5[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In member function ‘[01m[Kvoid Customer::[01;32m[Kbuy_tickets[m[K(uint32_t, uint32_t)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:41:59:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::Client<interfaces::srv::BuyTicket>::FutureAndRequestId[m[K’
+   41 |                     RCLCPP_INFO(this->get_logger(), result[01;31m[K->[m[Kmessage);
+      |                                                           [01;31m[K^~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:44:60:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::Client<interfaces::srv::BuyTicket>::FutureAndRequestId[m[K’
+   44 |                     RCLCPP_ERROR(this->get_logger(), result[01;31m[K->[m[Kmessage);
+      |                                                            [01;31m[K^~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K At global scope:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:59:5:[m[K [01;35m[Kwarning: [m[Ksecond argument of ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’ should be ‘[01m[Kchar **[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmain-Wmain]8;;[m[K]
+   59 | int [01;35m[Kmain[m[K(int argc, char* argv) {
+      |     [01;35m[K^~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char*)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/customer.cpp:66:24:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kchar*[m[K’ to ‘[01m[Kconst char* const*[m[K’
+   66 |     rclcpp::init(argc, [01;31m[Kargv[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [01;31m[K|[m[K
+      |                        [01;31m[Kchar*[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:77:24:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rclcpp::[01;32m[Kinit[m[K(int, const char* const*, const InitOptions&, SignalHandlerOptions)[m[K’
+   77 |   [01;36m[Kchar const * const * argv[m[K,
+      |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   63 |         uint32_t [01;35m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kmusn_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   64 |         uint32_t [01;35m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_dates_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   65 |         uint32_t [01;35m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kprices_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   66 |         uint32_t [01;35m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;35m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kremng_durations_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   67 |         uint32_t [01;35m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kflexible array member ‘[01m[KConcertServer::concert_names_[m[K’ not at end of ‘[01m[Kclass ConcertServer[m[K’
+   63 |         uint32_t [01;31m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_names_ [][m[K’
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::musn_names_ [][m[K’
+   64 |         uint32_t [01;31m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_dates_ [][m[K’
+   65 |         uint32_t [01;31m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::prices_ [][m[K’
+   66 |         uint32_t [01;31m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::remng_durations_ [][m[K’
+   67 |         uint32_t [01;31m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:72[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:19[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:66[m[K:
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_musn_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+      |                                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_dates_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_prices_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   34 |                 message.prices = [01;31m[Kprices_[m[K;
+      |                                  [01;31m[K^~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_remng_durations_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+   54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+      |                                                                  [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   63 |         uint32_t [01;35m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kmusn_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   64 |         uint32_t [01;35m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_dates_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   65 |         uint32_t [01;35m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kprices_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   66 |         uint32_t [01;35m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;35m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kremng_durations_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   67 |         uint32_t [01;35m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kflexible array member ‘[01m[KConcertServer::concert_names_[m[K’ not at end of ‘[01m[Kclass ConcertServer[m[K’
+   63 |         uint32_t [01;31m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_names_ [][m[K’
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::musn_names_ [][m[K’
+   64 |         uint32_t [01;31m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_dates_ [][m[K’
+   65 |         uint32_t [01;31m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::prices_ [][m[K’
+   66 |         uint32_t [01;31m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::remng_durations_ [][m[K’
+   67 |         uint32_t [01;31m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   63 |         uint32_t [01;35m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kmusn_names_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   64 |         uint32_t [01;35m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kconcert_dates_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   65 |         uint32_t [01;35m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kprices_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   66 |         uint32_t [01;35m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;35m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;35m[Kwarning: [m[KISO C++ forbids flexible array member ‘[01m[Kremng_durations_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   67 |         uint32_t [01;35m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kflexible array member ‘[01m[KConcertServer::concert_names_[m[K’ not at end of ‘[01m[Kclass ConcertServer[m[K’
+   63 |         uint32_t [01;31m[Kconcert_names_[m[K[] = {"Lollapalooza", "Coachella", "The Big House"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:63:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_names_ [][m[K’
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:64:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::musn_names_ [][m[K’
+   64 |         uint32_t [01;31m[Kmusn_names_[m[K[] = {"Various Artists", "Various Artists", "Zach Bryan"};
+      |                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:65:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::concert_dates_ [][m[K’
+   65 |         uint32_t [01;31m[Kconcert_dates_[m[K[] = {"2026-7-31", "2026-4-10", "2025-9-27"};
+      |                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:66:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::prices_ [][m[K’
+   66 |         uint32_t [01;31m[Kprices_[m[K[] = {415, 649, 170};
+      |                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:67:18:[m[K [01;31m[Kerror: [m[Kinitializer for flexible array member ‘[01m[Kuint32_t ConcertServer::remng_durations_ [][m[K’
+   67 |         uint32_t [01;31m[Kremng_durations_[m[K[] = {307, 195, 0};
+      |                  [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:72[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:19[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:66[m[K:
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_musn_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+      |                                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_dates_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_prices_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   34 |                 message.prices = [01;31m[Kprices_[m[K;
+      |                                  [01;31m[K^~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In lambda function:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:31:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   31 |                 message.concert_names = [01;31m[Kconcert_names_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:72[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:19[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:4[m[K:
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_remng_durations_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/13/vector:66[m[K:
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:32:38:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_musn_names_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   32 |                 message.musn_names = [01;31m[Kmusn_names_[m[K;
+      |                                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:33:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_concert_dates_type[m[K’ {aka ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   33 |                 message.concert_dates = [01;31m[Kconcert_dates_[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = std::__cxx11::basic_string<char>; _Alloc = std::allocator<std::__cxx11::basic_string<char> >][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<std::__cxx11::basic_string<char> >[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:34:34:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_prices_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   34 |                 message.prices = [01;31m[Kprices_[m[K;
+      |                                  [01;31m[K^~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:35:43:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kinterfaces::msg::ConcertInfo_<std::allocator<void> >::_remng_durations_type[m[K’ {aka ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >[m[K’} and ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’})
+   35 |                 message.remng_durations = [01;31m[Kremng_durations_[m[K;
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:210:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(const std::vector<_Tp, _Alloc>&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  210 |     [01;36m[Kvector<_Tp, _Alloc>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/vector.tcc:211:42:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kconst std::vector<unsigned int, std::allocator<unsigned int> >&[m[K’
+  211 |     operator=([01;36m[Kconst vector<_Tp, _Alloc>& __x[m[K)
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::vector<_Tp, _Alloc>&&) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  766 |       [01;36m[Koperator[m[K=(vector&& __x) noexcept(_Alloc_traits::_S_nothrow_move())
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:766:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::vector<unsigned int, std::allocator<unsigned int> >&&[m[K’
+  766 |       operator=([01;36m[Kvector&& __x[m[K) noexcept(_Alloc_traits::_S_nothrow_move())
+      |                 [01;36m[K~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::[01;32m[Koperator=[m[K(std::initializer_list<_Tp>) [35m[K[with _Tp = unsigned int; _Alloc = std::allocator<unsigned int>][m[K[m[K’
+  788 |       [01;36m[Koperator[m[K=(initializer_list<value_type> __l)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_vector.h:788:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kuint32_t [][m[K’ {aka ‘[01m[Kunsigned int [][m[K’} to ‘[01m[Kstd::initializer_list<unsigned int>[m[K’
+  788 |       operator=([01;36m[Kinitializer_list<value_type> __l[m[K)
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:[m[K In member function ‘[01m[Kvoid ConcertServer::[01;32m[Kticket_purchase[m[K(std::shared_ptr<interfaces::srv::BuyTicket_Request_<std::allocator<void> > >, std::shared_ptr<interfaces::srv::BuyTicket_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:45:53:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   45 |             RCLCPP_INFO_STREAM(this->get_logger(), ([01;35m[K"Received request to buy %u tickets for concert id %u"[m[K, request->quantity, request->concert_id));
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+   54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+      |                                                                  [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/wbk/concert_ws/src/concert_nodes/src/server.cpp:54:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kconcert_id[m[K’ was not declared in this scope
+   54 |                                 " tickets for " + concert_names_[[01;31m[Kconcert_id[m[K] + "for " + std::to_string(purchase_total);
+      |                                                                  [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76: CMakeFiles/publisher.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/publisher.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/buy_service.dir/build.make:76: CMakeFiles/buy_service.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/buy_service.dir/all] Error 2
+gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76: CMakeFiles/subscriber.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/subscriber.dir/all] Error 2
+gmake[2]: *** [CMakeFiles/buy_client.dir/build.make:76: CMakeFiles/buy_client.dir/src/customer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/buy_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

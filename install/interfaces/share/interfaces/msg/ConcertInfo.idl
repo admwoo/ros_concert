@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interfaces/msg/ConcertInfo.msg
+// generated code does not contain a copyright notice
+
+
+module interfaces {
+  module msg {
+    struct ConcertInfo {
+      uint32 concert_count;
+
+      sequence<string> concert_names;
+
+      sequence<string> musn_names;
+
+      sequence<string> concert_dates;
+
+      sequence<uint32> prices;
+
+      sequence<uint32> remng_durations;
+    };
+  };
+};

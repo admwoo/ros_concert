@@ -1,0 +1,4 @@
+Invoking command in '/home/wbk/concert_ws/src/build/concert_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/concert_nodes -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/src/install/concert_nodes
+Invoked command in '/home/wbk/concert_ws/src/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/concert_nodes -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/src/install/concert_nodes
+Invoking command in '/home/wbk/concert_ws/src/build/concert_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/src/build/concert_nodes -- -j11 -l11
+Invoked command in '/home/wbk/concert_ws/src/build/concert_nodes' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/src/build/concert_nodes -- -j11 -l11

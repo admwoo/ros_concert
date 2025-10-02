@@ -1,0 +1,60 @@
+[0.005s] Invoking command in '/home/wbk/concert_ws/src/build/concert_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/concert_nodes -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/src/install/concert_nodes
+[0.034s] -- The C compiler identification is GNU 13.3.0
+[0.061s] -- The CXX compiler identification is GNU 13.3.0
+[0.067s] -- Detecting C compiler ABI info
+[0.100s] -- Detecting C compiler ABI info - done
+[0.105s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.105s] -- Detecting C compile features
+[0.105s] -- Detecting C compile features - done
+[0.108s] -- Detecting CXX compiler ABI info
+[0.145s] -- Detecting CXX compiler ABI info - done
+[0.149s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.149s] -- Detecting CXX compile features
+[0.150s] -- Detecting CXX compile features - done
+[0.151s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.197s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.237s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.251s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.256s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.263s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.270s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.300s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.301s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.326s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.332s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.340s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.368s] -- Found interfaces: 0.0.0 (/home/wbk/concert_ws/install/interfaces/share/interfaces/cmake)
+[0.374s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.416s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.416s] -- Configured cppcheck include dirs: 
+[0.416s] -- Configured cppcheck exclude dirs and/or files: 
+[0.416s] -- Added test 'lint_cmake' to check CMake code style
+[0.417s] -- Added test 'uncrustify' to check C / C++ code style
+[0.417s] -- Configured uncrustify additional arguments: 
+[0.417s] -- Added test 'xmllint' to check XML markup files
+[0.418s] -- Configuring done (0.4s)
+[0.424s] -- Generating done (0.0s)
+[0.426s] -- Build files have been written to: /home/wbk/concert_ws/src/build/concert_nodes
+[0.429s] Invoked command in '/home/wbk/concert_ws/src/build/concert_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/wbk/concert_ws/src/concert_nodes -DCMAKE_INSTALL_PREFIX=/home/wbk/concert_ws/src/install/concert_nodes
+[0.430s] Invoking command in '/home/wbk/concert_ws/src/build/concert_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/src/build/concert_nodes -- -j11 -l11
+[0.448s] [ 50%] [32mBuilding CXX object CMakeFiles/publish_concert_info.dir/src/publish_concert_info.cpp.o[0m
+[0.448s] [ 50%] [32mBuilding CXX object CMakeFiles/subscribe_concert_info.dir/src/subscribe_concert_info.cpp.o[0m
+[1.401s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:8:37:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kclass[m[K’
+[1.401s]     8 | using namespace std::chrono_literals
+[1.401s]       |                                     [01;31m[K^[m[K
+[1.401s]       |                                     [32m[K;[m[K
+[1.401s]     9 | 
+[1.401s]    10 | [32m[Kclass[m[K ConcertInfoSubscriber : public rclcpp::Node {
+[1.401s]       | [32m[K~~~~~[m[K                                
+[1.417s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:[m[K In constructor ‘[01m[KConcertInfoSubscriber::[01;32m[KConcertInfoSubscriber[m[K()[m[K’:
+[1.417s] [01m[K/home/wbk/concert_ws/src/concert_nodes/src/subscribe_concert_info.cpp:20:7:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription[m[K’ was not declared in this scope; did you mean ‘[01m[Ksubscription_[m[K’?
+[1.417s]    20 |       [01;31m[Ksubscription[m[K = this->create_subscription<interfaces::msg::ConcertInfo>("topic", 10, topic_callback);
+[1.417s]       |       [01;31m[K^~~~~~~~~~~~[m[K
+[1.417s]       |       [32m[Ksubscription_[m[K
+[2.218s] gmake[2]: *** [CMakeFiles/subscribe_concert_info.dir/build.make:76: CMakeFiles/subscribe_concert_info.dir/src/subscribe_concert_info.cpp.o] Error 1
+[2.218s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/subscribe_concert_info.dir/all] Error 2
+[2.218s] gmake[1]: *** Waiting for unfinished jobs....
+[2.374s] [ 75%] [32m[1mLinking CXX executable publish_concert_info[0m
+[2.439s] [ 75%] Built target publish_concert_info
+[2.439s] gmake: *** [Makefile:146: all] Error 2
+[2.441s] Invoked command in '/home/wbk/concert_ws/src/build/concert_nodes' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/wbk/concert_ws/src/build/concert_nodes -- -j11 -l11
